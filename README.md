@@ -263,7 +263,15 @@
 **Description:** Neofetch is a command-line system information tool written in bash 3.2+. Neofetch displays information about your operating system, software and hardware in an aesthetic and visually pleasing way.
 
 **Installation:** See the [installation wiki](https://github.com/dylanaraps/neofetch/wiki/Installation)
- 
+
+## 27. Lidless
+
+**Supported Platforms:** Windows 10/11
+
+**Description:** Really powers off the laptop's internal panel (backlight off, not brightness 0) while keeping the machine awake so long jobs keep running; any key wakes it and it never locks the screen.
+
+**Installation:** Download the self-contained single-file executable from [GitHub Releases](https://github.com/Yang-YTY123/screen-off-keep-awake/releases).
+
 ## Contributing
 Do you want to contribute to the repository? Just use this format and insert what you want, a line after the latest entry.
 
