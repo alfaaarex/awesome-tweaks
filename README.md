@@ -264,6 +264,16 @@
 
 **Installation:** See the [installation wiki](https://github.com/dylanaraps/neofetch/wiki/Installation)
  
+## 27. NotchNook Windows
+
+![NotchNook Windows screenshot](https://notchnook.win/pad/notchnook-windows-1.0.2.jpg)
+
+**Supported Platforms:** Windows 10 22H2 and Windows 11 (x64)
+
+**Description:** A customizable pill or notch for the Windows desktop with media controls, a file tray, timers, notes, and coding agent status. The app has a 48-hour trial and a one-time license for up to two PCs.
+
+**Installation:** Download from the [official site](https://notchnook.win/download).
+
 ## Contributing
 Do you want to contribute to the repository? Just use this format and insert what you want, a line after the latest entry.
 
