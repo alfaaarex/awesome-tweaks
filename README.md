@@ -264,6 +264,36 @@
 
 **Installation:** See the [installation wiki](https://github.com/dylanaraps/neofetch/wiki/Installation)
  
+## 27. NotchNook Pro
+
+![NotchNook Pro](https://notchnook.pro/img/og.png)
+
+**Supported Platforms:** macOS
+
+**Description:** Media controls, calendar, files and coding agent status in the Mac notch.
+
+**Installation:** Download from the [official website](https://notchnook.pro/).
+
+## 28. Magic Dock
+
+![Magic Dock](https://magicdock.app/img/og.png)
+
+**Supported Platforms:** macOS
+
+**Description:** A customizable macOS Dock replacement with widgets, themes and saved workspaces.
+
+**Installation:** Download from the [official website](https://magicdock.app/).
+
+## 29. Lo-Rain
+
+![Lo-Rain](https://lorain.app/og/home.jpg)
+
+**Supported Platforms:** macOS
+
+**Description:** Animated weather scenes, ambient sound, wallpapers and screensavers for macOS.
+
+**Installation:** Download from the [official website](https://lorain.app/).
+
 ## Contributing
 Do you want to contribute to the repository? Just use this format and insert what you want, a line after the latest entry.
 
