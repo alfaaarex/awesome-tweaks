@@ -264,6 +264,16 @@
 
 **Installation:** See the [installation wiki](https://github.com/dylanaraps/neofetch/wiki/Installation)
  
+## 27. Klakk
+
+![Klakk General settings on Windows](https://tryklakk.com/assets/images/windows/klakk-general-en-1.4.4.png)
+
+**Supported Platforms:** Windows, macOS
+
+**Description:** Add typing sounds to a laptop or desktop keyboard without changing the hardware. Choose from 14 sound packs and adjust the playback volume.
+
+**Installation:** [Download from the developer](https://tryklakk.com/en/download/) (three-day trial from first launch, then US$6.99 per platform plus applicable tax, paid once). The Windows installer is unsigned.
+
 ## Contributing
 Do you want to contribute to the repository? Just use this format and insert what you want, a line after the latest entry.
 
